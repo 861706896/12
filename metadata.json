@@ -1,0 +1,8 @@
+{
+  "name": "4.22 Light Year Corridor",
+  "description": "A poetic sci-fi experience where you save 2021 Earth from Proxima b in 2025 using quantum pulses and memories.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
